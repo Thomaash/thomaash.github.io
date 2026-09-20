@@ -26,13 +26,6 @@
       rel: "noopener me",
     },
     {
-      headingKey: "mastodon_heading",
-      descKey: "mastodon_desc",
-      labelKey: "mastodon_label",
-      href: "https://toot.community/@tomina",
-      rel: "noopener me",
-    },
-    {
       headingKey: "bluesky_heading",
       descKey: "bluesky_desc",
       labelKey: "bluesky_label",
